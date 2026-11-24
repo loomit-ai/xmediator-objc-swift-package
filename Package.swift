@@ -8,7 +8,7 @@ let package = Package(
         .library(name: "XMediatorObjC", targets: ["XMediatorObjCTarget"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/x3mads/xmediator-swift-package.git", exact: "1.177.2"),
+        .package(url: "https://github.com/x3mads/xmediator-swift-package.git", exact: "1.181.1"),
     ],
     targets: [
         .target(
@@ -22,8 +22,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "XMediatorObjC",
-            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorObjC/XMediatorObjC-1.177.2.0.zip",
-            checksum: "d2c3205ac8ea5277fc0922dc199bf6e0b3d97417d254d65e44c211fa046fdf11"
+            url: "https://ios-artifact-registry.x3mads.com/cocoapods/XMediatorObjC/XMediatorObjC-1.181.1.0.zip",
+            checksum: "386857eda5af071998a5e0ecf34befd9deec96a74e7173b20756bee36d92a936"
         ),
     ]
 )
